@@ -1,1 +1,1 @@
-Bu həll edilmiş mesajdır
+Hello from main
