@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Bu main mesajıdır
+=======
+Bu conflict-branch mesajıdır
+>>>>>>> conflict-branch
